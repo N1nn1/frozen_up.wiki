@@ -17,13 +17,13 @@ they can be bred with `Potatoes`, `Beetroots` and `Carrots`, annd they drop a co
 
 In the mod, chiloos have two main uses:
 
-### - shearing
+### - Shearing
 Any adult chilloo can be right-clicked with `Shears`(or any item in the `#c:shears` item tag if on fabric), when sheared they will drop a random number of
 [[Chilloo Feathers|Chilloo Feathers]]  that goes from `2 to 7`.
 Sheared chilloos will randomly grow back their feathers after `4200 in game ticks`.
 Sheared chilloos will start shivering in cold biomes, while chiloos that still have their coat of feathers will start sweating in warm biomes!
 
-### - farming
+### - Farming
 Chilloos have a random chance of digging up items from the ground when on dirt-like blocks(any block under the `#minecraft:dirt` block tag). 
 The items that can be dug up by chilloos are:
 - `Beetroots`
