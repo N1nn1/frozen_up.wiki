@@ -1,9 +1,17 @@
 ### [[Home|Home]]
 
 ### Mobs
-[[Chilloo|Chilloo]]
+- [[Chilloo|Chilloo]]
 
 ### Items
+- [[Chilloo Feathers|Chilloo Feathers]] 
+- [[Mugs|Mugs]]
+- [[Truffle|Truffle]]
+- [[Truffle Muffin|Truffle Muffin]]
 
 ### Blocks
+- [[Chilloo Feather Blocks|Chilloo Feather Blocks]]
+- [[Ice Blocks|Ice Blocks]]
+- [[Truffle Cake|Truffle Cake]]
+- [[Truffle Muffin|Truffle Muffin]]
 
