@@ -17,7 +17,7 @@ Drinking from any `Mug of Chocolate Milk` will remove **all** status effects fro
 ### - Truffle Hot Chocolate
 Drinking from any `Mug of Truffle Hot Chocolate` will remove **all negative** status effects from the player, and give them `Regeneration II` for `500 in game ticks` and `Speed II` for `200 in game ticks`
 
-## Craftings
+## Obtaining
 ### - Empty mug
 
 ![](mug_crafting.png)
